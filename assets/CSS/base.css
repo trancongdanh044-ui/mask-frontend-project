@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Francois+One&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap');
+:root{
+    --color-one: #103178;
+    --color-two: #FFC800;
+    --color-three: #F1F2F6;
+    --color-text: #005FBE;
+    --font: 'Inria serif', 'serif'
+}
+
+body{
+    margin: 0;
+    font-family: var(--font);
+}
+
+*{
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+.container{
+    /* background: var(--color-two); */
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
